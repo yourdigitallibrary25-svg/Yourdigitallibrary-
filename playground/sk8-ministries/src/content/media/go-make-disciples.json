@@ -2,6 +2,9 @@
   "title": "GO! Make Disciples",
   "type": "book",
   "language": "en",
+  "otherLanguages": [
+    "ne"
+  ],
   "image": "./images/screenshot-from-2026-12-15-14-11-37.webp",
   "content": [
     {
